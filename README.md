@@ -30,9 +30,8 @@ goal: Software Engineering Internship
 ```
 
 - 🎓 Computer Science student passionate about technology and problem-solving.
-- 🌱 Currently strengthening my DSA skills with C++.
 - 💻 Learning web development by building projects.
-- 🌟 Open Source Contributor — GSSOC'26.
+- 🌟 Open Source Contributor — GSSOC'26 , ECWOC'27 , GSOC'27.
 - 🚀 Always curious to explore new technologies and build things.
 
 ---
@@ -151,18 +150,6 @@ A campus complaint management platform designed to simplify reporting and tracki
 
 ---
 
-## 🎯 2026 Goals
-
-- [ ] Solve 500+ DSA problems
-- [ ] Strengthen C++ and problem-solving
-- [ ] Master JavaScript
-- [ ] Learn React
-- [ ] Build full-stack projects
-- [ ] Make meaningful open-source contributions
-- [ ] Secure a Software Engineering Internship
-
----
-
 ## 🤝 Connect With Me
 
 <div align="center">
@@ -178,6 +165,9 @@ A campus complaint management platform designed to simplify reporting and tracki
 <a href="https://github.com/PURNIMA1006">
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
+<a href="https://substack.com/@purnimaagrawal100?utm_source=share&utm_medium=android&r=8gcxt9">
+<img src="https://img.shields.io/badge/Substack-Follow-FF6719?style=for-the-badge&logo=substack&logoColor=white"/>
 
 </div>
 
